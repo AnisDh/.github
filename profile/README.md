@@ -54,6 +54,8 @@ Workload infrastructure on Kubernetes and OpenStack/AWS enables flexible deploym
 - **`backend-training`**, **`backend-adaptive-training`**, **`backend-adaptive-smart-assistant`**, **`backend-training-feedback`**, **`backend-answers-storage`** – Java-based microservices powering training logic, adaptive branching, assistance, and feedback capture.
 - **`frontend-training-portal`** – The Angular-based web interface for launching training exercises and reviewing progress.
 
+For a complete (categorized) list of CyberRangeCZ repositories and their roles, see **[`REPOSITORIES.md`](../REPOSITORIES.md)** in this repo.
+
 
 ## Documentation
 
